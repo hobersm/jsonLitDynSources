@@ -1,5 +1,4 @@
-{
-    "source1": [
+{    "source1": [
         {"URL": "https://raw.githubusercontent.com/hobersm/jsonLitTime/main/00.json"},
         {"URL": "https://raw.githubusercontent.com/hobersm/jsonLitTime/main/01.json"},
         {"URL": "https://raw.githubusercontent.com/hobersm/jsonLitTime/main/02.json"},
@@ -50,6 +49,32 @@
         {"URL": "https://api.npoint.io/7e40a03626644f82624a"},
         {"URL": "https://api.npoint.io/5abdc6d5674d92d74f7f"},
         {"URL": "https://api.npoint.io/8752354c7757f0566353"}
+    ],
+    "source3": [
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/00.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/01.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/02.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/03.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/04.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/05.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/06.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/07.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/08.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/09.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/10.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/11.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/12.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/13.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/14.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/15.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/16.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/17.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/18.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/19.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/20.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/21.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/22.json"},
+        {"URL": "https://storage.googleapis.com/quote-clock-api/quotes/newest_quotes/23.json"}
     ]
   }
   
